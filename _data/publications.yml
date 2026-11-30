@@ -21,7 +21,7 @@
   areas: [mllm]
   preprint: true
   links:
-    project: https://cmlab-korea.github.io/DOMINO/supple.html#interactive-control
+    project: https://cmlab-korea.github.io/DOMINO/supple.html
 - key: omni-modal-know-more
   title: "Omni-Modal LLMs Know More Than They Say"
   authors: "Na Min An, Taekyung Kim, Jaemyung Yu, Hyunjung Shim†, Dongyoon Han†"
