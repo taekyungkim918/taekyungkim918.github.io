@@ -13,6 +13,15 @@
 
 
 # Preprints
+- key: domino
+  title: "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing"
+  authors: "Jeahun Sung*, Seungho Choi*, Taekyung Kim†, Jihyong Oh†"
+  venue: "arXiv preprint, 2026"
+  year: 2026
+  areas: [mllm]
+  preprint: true
+  links:
+    project: https://cmlab-korea.github.io/DOMINO/supple.html#interactive-control
 - key: omni-modal-know-more
   title: "Omni-Modal LLMs Know More Than They Say"
   authors: "Na Min An, Taekyung Kim, Jaemyung Yu, Hyunjung Shim†, Dongyoon Han†"

@@ -27,7 +27,7 @@ bio:
 research:
   - title: Physical AI
     filter: physical
-    text: code-as-policy, agentic robotics, and Vision-Language-Action models.
+    text: code-as-policy, agentic robotics, representation learning and post-training for robot control, World Action Models, and Vision-Language-Action models.
   - title: LLMs, MLLMs, and agents
     filter: mllm
     text: LLM reasoning, on-policy distillation, memory agents, and video editing agents.
