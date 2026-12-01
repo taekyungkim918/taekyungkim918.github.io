@@ -13,6 +13,15 @@
 
 
 # Preprints
+- key: prola
+  title: "ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models"
+  authors: "Josep Marques*, Aecheon Jung*, Woohyeok Bang, Soyun Choi, Seunggyu Kim, Taekyung Kim, Sunwoo Lee, Sungeun Hong†"
+  venue: "arXiv preprint, 2026"
+  year: 2026
+  areas: [physical]
+  preprint: true
+  links:
+    project: https://aim-skku.github.io/ProLA/
 - key: domino
   title: "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing"
   authors: "Jeahun Sung*, Seungho Choi*, Taekyung Kim†, Jihyong Oh†"
@@ -21,6 +30,7 @@
   areas: [mllm]
   preprint: true
   links:
+    paper: https://arxiv.org/abs/2611.39488
     project: https://cmlab-korea.github.io/DOMINO/supple.html
 - key: omni-modal-know-more
   title: "Omni-Modal LLMs Know More Than They Say"
