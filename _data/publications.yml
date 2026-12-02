@@ -21,6 +21,7 @@
   areas: [physical]
   preprint: true
   links:
+    paper: https://arxiv.org/abs/2612.01526
     project: https://aim-skku.github.io/ProLA/
 - key: domino
   title: "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing"
